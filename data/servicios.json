@@ -1,0 +1,92 @@
+[
+  {
+    "id": "srv-software-engineering",
+    "slug": "software-engineering",
+    "nombre": "S&G Software Engineering",
+    "descripcion": "Sistemas empresariales, ERP, CRM, aplicaciones web, móviles, PWA, SaaS e integración de APIs.",
+    "capacidades": [
+      "ERP y CRM",
+      "Web y Móvil",
+      "PWA y SaaS",
+      "APIs"
+    ],
+    "icono": "assets/icons/software-engineering.svg",
+    "orden": 1,
+    "activo": true
+  },
+  {
+    "id": "srv-artificial-intelligence",
+    "slug": "artificial-intelligence",
+    "nombre": "S&G Artificial Intelligence",
+    "descripcion": "Asistentes inteligentes, chatbots, automatización e IA aplicada a negocios.",
+    "capacidades": [
+      "Asistentes inteligentes",
+      "Chatbots",
+      "Automatización",
+      "IA aplicada"
+    ],
+    "icono": "assets/icons/artificial-intelligence.svg",
+    "orden": 2,
+    "activo": true
+  },
+  {
+    "id": "srv-cloud-solutions",
+    "slug": "cloud-solutions",
+    "nombre": "S&G Cloud Solutions",
+    "descripcion": "AWS, Azure, migraciones, servidores, Docker e infraestructura cloud.",
+    "capacidades": [
+      "AWS y Azure",
+      "Migraciones",
+      "Servidores",
+      "Docker"
+    ],
+    "icono": "assets/icons/cloud-solutions.svg",
+    "orden": 3,
+    "activo": true
+  },
+  {
+    "id": "srv-cybersecurity",
+    "slug": "cybersecurity",
+    "nombre": "S&G Cybersecurity",
+    "descripcion": "Seguridad informática, identidades, accesos y arquitectura Zero Trust.",
+    "capacidades": [
+      "Seguridad informática",
+      "Identidades",
+      "Accesos",
+      "Zero Trust"
+    ],
+    "icono": "assets/icons/cybersecurity.svg",
+    "orden": 4,
+    "activo": true
+  },
+  {
+    "id": "srv-data-analytics",
+    "slug": "data-analytics",
+    "nombre": "S&G Data & Analytics",
+    "descripcion": "Business Intelligence, Power BI, ingeniería de datos, dashboards y análisis predictivo.",
+    "capacidades": [
+      "Business Intelligence",
+      "Power BI",
+      "Ingeniería de datos",
+      "Análisis predictivo"
+    ],
+    "icono": "assets/icons/data-analytics.svg",
+    "orden": 5,
+    "activo": true
+  },
+  {
+    "id": "srv-it-consulting",
+    "slug": "it-consulting",
+    "nombre": "S&G IT Consulting",
+    "descripcion": "Consultoría, transformación digital, mantenimiento y soporte empresarial.",
+    "capacidades": [
+      "Consultoría TI",
+      "Transformación digital",
+      "Mantenimiento",
+      "Soporte empresarial"
+    ],
+    "icono": "assets/icons/it-consulting.svg",
+    "orden": 6,
+    "activo": true
+  }
+]

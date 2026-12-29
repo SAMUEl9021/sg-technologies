@@ -1,0 +1,30 @@
+# Dependencias de desarrollo npm
+node_modules/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Variables de entorno, credenciales y secretos locales (nunca versionar)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Registros y archivos temporales
+*.log
+npm-debug.log*
+tmp/
+temp/

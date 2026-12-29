@@ -1,0 +1,13 @@
+{
+  "name": "sg-technologies-web",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Sitio web corporativo de S&G Technologies construido con HTML semántico, Bootstrap 5 y JavaScript puro, preparado para futura API y base de datos.",
+  "scripts": {
+    "dev": "node ./node_modules/http-server/bin/http-server . -p 5173 -c-1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
+

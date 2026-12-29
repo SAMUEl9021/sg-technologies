@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="S&amp;G Technologies: soluciones tecnológicas empresariales en ingeniería de software, inteligencia artificial, nube, ciberseguridad, datos y consultoría TI.">
+  <meta name="theme-color" content="#071226">
+  <title>S&amp;G Technologies | Tecnología sin límites</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/sg-logo.svg">
+
+  <!-- Tipografía moderna y legible -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 (CSS) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilos corporativos -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Scripts con defer en orden: Bootstrap, configuración, servicios, UI y app -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/services/http.service.js" defer></script>
+  <script src="js/services/servicios.service.js" defer></script>
+  <script src="js/services/contacto.service.js" defer></script>
+  <script src="js/ui/servicios.ui.js" defer></script>
+  <script src="js/ui/contacto.ui.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body class="sg-body">
+  <a class="sg-skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Cabecera blanca: logo a la izquierda, navegación centrada y CTA oscuro -->
+  <header class="sg-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-light sg-navbar" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand sg-brand" href="#inicio" data-nav-link="inicio">
+          <img
+            src="assets/img/sg-logo-oficial.jpg"
+            alt="S&amp;G Technologies — Tecnología sin límites"
+            width="1600"
+            height="900"
+            class="sg-brand-logo-img"
+          >
+        </a>
+
+        <button
+          class="navbar-toggler sg-navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#sgNavMenu"
+          aria-controls="sgNavMenu"
+          aria-expanded="false"
+          aria-label="Abrir o cerrar menú de navegación"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="sgNavMenu">
+          <ul class="navbar-nav mx-lg-auto align-items-lg-center gap-lg-1 pt-3 pt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link sg-nav-link active" href="#inicio" data-nav-link="inicio" aria-current="page">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link sg-nav-link" href="#servicios" data-nav-link="servicios">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link sg-nav-link" href="#nosotros" data-nav-link="nosotros">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link sg-nav-link" href="#forma-de-trabajo" data-nav-link="forma-de-trabajo">Cómo trabajamos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link sg-nav-link" href="#contacto" data-nav-link="contacto">Contacto</a>
+            </li>
+          </ul>
+
+          <div class="sg-nav-cta pt-3 pt-lg-0">
+            <a href="#contacto" class="btn sg-btn-dark" data-nav-link="contacto">
+              Hablemos de tu proyecto
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal" tabindex="-1">
+    <!-- Portada azul noche en dos columnas -->
+    <section id="inicio" class="sg-hero" aria-labelledby="hero-titulo">
+      <div class="sg-hero-backdrop" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-6">
+            <p class="sg-eyebrow sg-eyebrow-dark">Soluciones tecnológicas empresariales</p>
+            <h1 id="hero-titulo" class="sg-hero-title">
+              Impulsamos tu empresa con <span class="sg-hero-accent">tecnología inteligente</span>
+            </h1>
+            <p class="sg-hero-lead">
+              Diseñamos, desarrollamos e integramos soluciones digitales seguras, escalables y alineadas con los objetivos de crecimiento de empresas y emprendedores.
+            </p>
+            <div class="sg-hero-actions d-flex flex-column flex-sm-row gap-3 mt-4">
+              <a href="#servicios" class="btn sg-btn-cyan" data-nav-link="servicios">
+                Explorar servicios
+              </a>
+              <a href="#contacto" class="btn sg-btn-hero-outline" data-nav-link="contacto">
+                Hablemos de tu proyecto
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="sg-hero-visual-wrap">
+              <img
+                src="assets/img/hero-processor.svg"
+                alt="Ilustración de un procesador tecnológico con conexiones luminosas"
+                width="560"
+                height="440"
+                class="sg-hero-visual img-fluid"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios sobre fondo gris azulado claro -->
+    <section id="servicios" class="sg-section sg-section-light" aria-labelledby="servicios-titulo">
+      <div class="container">
+        <div class="sg-section-header sg-section-header-center text-lg-center">
+          <p class="sg-eyebrow">Portafolio de servicios</p>
+          <h2 id="servicios-titulo" class="sg-section-title">Nuestras soluciones</h2>
+          <p class="sg-section-subtitle mb-0">
+            Cubrimos las áreas clave de la tecnología empresarial: ingeniería de software, inteligencia artificial, nube, ciberseguridad, analítica de datos y consultoría TI.
+          </p>
+        </div>
+
+        <!-- Contenedor de estados dinámicos de la sección (cargando, vacío, error) -->
+        <div id="servicios-estado" class="sg-state-box" role="status" aria-live="polite">
+          Cargando catálogo de servicios...
+        </div>
+
+        <noscript>
+          <div class="sg-state-box sg-state-error" role="alert">
+            Activa JavaScript en tu navegador para visualizar el catálogo dinámico de servicios de S&amp;G Technologies.
+          </div>
+        </noscript>
+
+        <!-- Grilla 3 x 2 generada dinámicamente desde data/servicios.json vía servicios.service.js -->
+        <div id="servicios-grid" class="row g-4 d-none"></div>
+      </div>
+    </section>
+
+    <!-- Nosotros: texto a la izquierda y panel a la derecha -->
+    <section id="nosotros" class="sg-section sg-section-white" aria-labelledby="nosotros-titulo">
+      <div class="container">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-6">
+            <p class="sg-eyebrow">Sobre nosotros</p>
+            <h2 id="nosotros-titulo" class="sg-section-title">Ingeniería con foco empresarial y visión de largo plazo</h2>
+            <p class="sg-body-copy">
+              En S&amp;G Technologies acompañamos a empresas consolidadas y emprendedores que necesitan criterio técnico, sistemas confiables y una ruta tecnológica ordenada.
+            </p>
+            <p class="sg-body-copy mb-0">
+              Priorizamos arquitecturas sostenibles, seguridad desde el diseño y decisiones prácticas para que cada proyecto tecnológico aporte valor real a la operación diaria.
+            </p>
+          </div>
+
+          <div class="col-lg-6">
+            <aside class="sg-about-panel" aria-label="Pilares de trabajo de S&amp;G Technologies">
+              <ul class="sg-about-list list-unstyled mb-0">
+                <li class="sg-about-item">
+                  <span class="sg-about-marker" aria-hidden="true">01</span>
+                  <div>
+                    <h3 class="sg-about-title">Soluciones a medida</h3>
+                    <p class="sg-about-desc mb-0">
+                      Diseñamos cada sistema según la realidad operativa, el tamaño y las prioridades concretas de tu empresa, evitando complejidad innecesaria.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="sg-about-item">
+                  <span class="sg-about-marker" aria-hidden="true">02</span>
+                  <div>
+                    <h3 class="sg-about-title">Comunicación clara</h3>
+                    <p class="sg-about-desc mb-0">
+                      Mantenemos alcances definidos, conversaciones técnicas en lenguaje directo y visibilidad constante sobre cada avance y decisión.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="sg-about-item">
+                  <span class="sg-about-marker" aria-hidden="true">03</span>
+                  <div>
+                    <h3 class="sg-about-title">Acompañamiento</h3>
+                    <p class="sg-about-desc mb-0">
+                      Trabajamos junto a tu equipo desde la definición inicial hasta la puesta en marcha, la adopción y el crecimiento evolutivo de la plataforma.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo trabajamos: fondo oscuro y cuatro tarjetas -->
+    <section id="forma-de-trabajo" class="sg-section sg-section-dark" aria-labelledby="forma-trabajo-titulo">
+      <div class="container">
+        <div class="sg-section-header sg-section-header-center text-lg-center">
+          <p class="sg-eyebrow sg-eyebrow-dark">Metodología</p>
+          <h2 id="forma-trabajo-titulo" class="sg-section-title sg-section-title-dark">Cómo trabajamos</h2>
+          <p class="sg-section-subtitle sg-section-subtitle-dark mb-0">
+            Estructuramos cada iniciativa en cuatro etapas verificables para reducir riesgos técnicos y entregar soluciones listas para evolucionar.
+          </p>
+        </div>
+
+        <ol class="row g-4 list-unstyled mb-0">
+          <li class="col-md-6 col-lg-3">
+            <article class="sg-process-card h-100">
+              <span class="sg-process-step" aria-hidden="true">01</span>
+              <h3 class="sg-process-title">Descubrimiento</h3>
+              <p class="sg-process-desc mb-0">
+                Analizamos los procesos actuales, prioridades del negocio y necesidades técnicas para definir objetivos y alcance claros.
+              </p>
+            </article>
+          </li>
+
+          <li class="col-md-6 col-lg-3">
+            <article class="sg-process-card h-100">
+              <span class="sg-process-step" aria-hidden="true">02</span>
+              <h3 class="sg-process-title">Diseño</h3>
+              <p class="sg-process-desc mb-0">
+                Definimos una arquitectura modular, segura y mantenible junto con flujos de interfaz claros antes de pasar a implementación.
+              </p>
+            </article>
+          </li>
+
+          <li class="col-md-6 col-lg-3">
+            <article class="sg-process-card h-100">
+              <span class="sg-process-step" aria-hidden="true">03</span>
+              <h3 class="sg-process-title">Desarrollo</h3>
+              <p class="sg-process-desc mb-0">
+                Construimos la solución en entregas progresivas y organizadas, aplicando buenas prácticas de código e integración.
+              </p>
+            </article>
+          </li>
+
+          <li class="col-md-6 col-lg-3">
+            <article class="sg-process-card h-100">
+              <span class="sg-process-step" aria-hidden="true">04</span>
+              <h3 class="sg-process-title">Validación</h3>
+              <p class="sg-process-desc mb-0">
+                Revisamos funcionamiento, seguridad y usabilidad junto a tu equipo para asegurar una puesta en marcha confiable.
+              </p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contacto: texto a la izquierda y formulario blanco a la derecha -->
+    <section id="contacto" class="sg-section sg-section-light" aria-labelledby="contacto-titulo">
+      <div class="container">
+        <div class="row gy-5 gx-lg-5 align-items-start">
+          <div class="col-lg-5">
+            <p class="sg-eyebrow">Contacto</p>
+            <h2 id="contacto-titulo" class="sg-section-title">Hablemos de tu proyecto</h2>
+            <p class="sg-body-copy">
+              Cuéntanos qué desafío tecnológico deseas resolver o qué línea de servicio se ajusta mejor a tu empresa o emprendimiento.
+            </p>
+            <p class="sg-body-copy mb-0">
+              También puedes elegir directamente un servicio desde la sección de soluciones para precargarlo en el formulario.
+            </p>
+
+            <div class="sg-info-card mt-4" aria-label="Estado del canal de contacto">
+              <div class="d-flex align-items-center justify-content-between gap-2 mb-2">
+                <h3 class="sg-info-title mb-0">Estado del canal de envío</h3>
+                <span id="contacto-api-badge" class="sg-badge-pending">Envío no disponible</span>
+              </div>
+              <p id="contacto-api-copy" class="sg-info-copy mb-0">
+                El envío directo aún no está disponible porque la API y la base de datos están pendientes de implementación. Puedes probar la validación y selección de servicios; tus datos nunca se descartan ante un error.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="sg-form-card">
+              <form id="contacto-form" novalidate aria-describedby="contacto-ayuda">
+                <p id="contacto-ayuda" class="sg-form-note">
+                  Todos los campos marcados con <span class="sg-required" aria-hidden="true">*</span> son obligatorios.
+                </p>
+
+                <!-- Estado accesible del formulario (vacío, cargando, enviando, éxito, error) -->
+                <div
+                  id="contacto-estado"
+                  class="sg-alert d-none"
+                  role="status"
+                  aria-live="polite"
+                  aria-atomic="true"
+                ></div>
+
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contacto-nombre" class="form-label sg-label">
+                      Nombre completo <span class="sg-required" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      class="form-control sg-input"
+                      id="contacto-nombre"
+                      name="nombre"
+                      autocomplete="name"
+                      required
+                      minlength="2"
+                      maxlength="120"
+                      placeholder="Tu nombre o el de tu representante"
+                      aria-describedby="error-contacto-nombre"
+                    >
+                    <div id="error-contacto-nombre" class="invalid-feedback sg-feedback"></div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contacto-empresa" class="form-label sg-label">
+                      Empresa <span class="sg-optional-label">(opcional)</span>
+                    </label>
+                    <input
+                      type="text"
+                      class="form-control sg-input"
+                      id="contacto-empresa"
+                      name="empresa"
+                      autocomplete="organization"
+                      maxlength="120"
+                      placeholder="Nombre de tu organización"
+                      aria-describedby="error-contacto-empresa"
+                    >
+                    <div id="error-contacto-empresa" class="invalid-feedback sg-feedback"></div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contacto-correo" class="form-label sg-label">
+                      Correo electrónico <span class="sg-required" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      type="email"
+                      class="form-control sg-input"
+                      id="contacto-correo"
+                      name="correo"
+                      autocomplete="email"
+                      required
+                      maxlength="160"
+                      placeholder="nombre@empresa.com"
+                      aria-describedby="error-contacto-correo"
+                    >
+                    <div id="error-contacto-correo" class="invalid-feedback sg-feedback"></div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="contacto-servicio" class="form-label sg-label">
+                      Servicio de interés <span class="sg-required" aria-hidden="true">*</span>
+                    </label>
+                    <select
+                      class="form-select sg-input"
+                      id="contacto-servicio"
+                      name="servicio"
+                      required
+                      aria-describedby="error-contacto-servicio"
+                    >
+                      <option value="">Cargando servicios disponibles...</option>
+                    </select>
+                    <div id="error-contacto-servicio" class="invalid-feedback sg-feedback"></div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="contacto-mensaje" class="form-label sg-label">
+                      Mensaje <span class="sg-required" aria-hidden="true">*</span>
+                    </label>
+                    <textarea
+                      class="form-control sg-input"
+                      id="contacto-mensaje"
+                      name="mensaje"
+                      rows="5"
+                      required
+                      minlength="10"
+                      maxlength="2000"
+                      placeholder="Describe brevemente tu necesidad, contexto actual u objetivo del proyecto"
+                      aria-describedby="error-contacto-mensaje"
+                    ></textarea>
+                    <div id="error-contacto-mensaje" class="invalid-feedback sg-feedback"></div>
+                  </div>
+
+                  <div class="col-12 pt-2 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+                    <button type="submit" id="contacto-submit" class="btn sg-btn-dark">
+                      <span
+                        id="contacto-spinner"
+                        class="spinner-border spinner-border-sm me-2 d-none"
+                        role="status"
+                        aria-hidden="true"
+                      ></span>
+                      <span id="contacto-submit-text">Enviar consulta</span>
+                    </button>
+                    <span class="sg-form-hint">Tus datos se conservan en pantalla ante cualquier error.</span>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie blanco con logo oficial y navegación -->
+  <footer class="sg-footer">
+    <div class="container">
+      <div class="row gy-4 align-items-center justify-content-between">
+        <div class="col-md-5">
+          <a href="#inicio" class="sg-footer-brand d-inline-block mb-2" data-nav-link="inicio">
+            <img
+              src="assets/img/sg-logo-oficial.jpg"
+              alt="S&amp;G Technologies — Tecnología sin límites"
+              width="1600"
+              height="900"
+              class="sg-footer-logo-img"
+            >
+          </a>
+          <p class="sg-footer-tagline mb-0">
+            Soluciones tecnológicas empresariales para compañías y emprendedores.
+          </p>
+        </div>
+
+        <div class="col-md-7">
+          <nav aria-label="Navegación del pie de página">
+            <ul class="sg-footer-links list-unstyled d-flex flex-wrap gap-3 gap-lg-4 justify-content-md-end mb-0">
+              <li><a href="#inicio" data-nav-link="inicio">Inicio</a></li>
+              <li><a href="#servicios" data-nav-link="servicios">Servicios</a></li>
+              <li><a href="#nosotros" data-nav-link="nosotros">Nosotros</a></li>
+              <li><a href="#forma-de-trabajo" data-nav-link="forma-de-trabajo">Cómo trabajamos</a></li>
+              <li><a href="#contacto" data-nav-link="contacto">Contacto</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <hr class="sg-footer-divider">
+
+      <div class="d-flex flex-column flex-sm-row justify-content-between gap-2 sg-footer-meta">
+        <p class="mb-0">&copy; <span id="sg-year">2026</span> S&amp;G Technologies. Todos los derechos reservados.</p>
+        <p class="mb-0">Sitio corporativo &middot; Integración de API pendiente</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

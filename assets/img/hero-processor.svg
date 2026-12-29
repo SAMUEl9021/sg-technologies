@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" width="560" height="440" fill="none" role="img" aria-hidden="true">
+  <defs>
+    <radialGradient id="sgCoreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.34" />
+      <stop offset="48%" stop-color="#0ea5e9" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#071226" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sgChipBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172c4d" />
+      <stop offset="55%" stop-color="#0d1c36" />
+      <stop offset="100%" stop-color="#081326" />
+    </linearGradient>
+    <linearGradient id="sgChipBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38e8ff" />
+      <stop offset="50%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="sgCorePlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11284a" />
+      <stop offset="100%" stop-color="#08162d" />
+    </linearGradient>
+    <linearGradient id="sgTraceH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="sgTraceV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.2" />
+    </linearGradient>
+    <filter id="sgSoftBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Resplandor ambiental y anillos de arquitectura -->
+  <circle cx="280" cy="220" r="205" fill="url(#sgCoreGlow)" />
+  <circle cx="280" cy="220" r="186" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 6" />
+  <circle cx="280" cy="220" r="142" stroke="#22d3ee" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Trazas luminosas de circuito: izquierda -->
+  <g stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M186 164 H134 L104 134 H58" stroke="url(#sgTraceH)" />
+    <path d="M186 196 H112 L90 174 H42" stroke="#22d3ee" stroke-opacity="0.55" />
+    <path d="M186 220 H74" stroke="#38e8ff" stroke-opacity="0.88" filter="url(#sgSoftBlur)" />
+    <path d="M186 244 H116 L92 268 H46" stroke="#22d3ee" stroke-opacity="0.55" />
+    <path d="M186 276 H138 L108 306 H66" stroke="url(#sgTraceH)" />
+
+    <!-- Trazas luminosas de circuito: derecha -->
+    <path d="M374 164 H426 L456 134 H502" stroke="url(#sgTraceH)" />
+    <path d="M374 196 H448 L470 174 H518" stroke="#22d3ee" stroke-opacity="0.55" />
+    <path d="M374 220 H486" stroke="#38e8ff" stroke-opacity="0.88" filter="url(#sgSoftBlur)" />
+    <path d="M374 244 H444 L468 268 H514" stroke="#22d3ee" stroke-opacity="0.55" />
+    <path d="M374 276 H422 L452 306 H494" stroke="url(#sgTraceH)" />
+
+    <!-- Trazas luminosas de circuito: arriba -->
+    <path d="M224 126 V84 L196 56 V32" stroke="url(#sgTraceV)" />
+    <path d="M252 126 V68 L236 52" stroke="#22d3ee" stroke-opacity="0.55" />
+    <path d="M280 126 V40" stroke="#38e8ff" stroke-opacity="0.88" filter="url(#sgSoftBlur)" />
+    <path d="M308 126 V68 L324 52" stroke="#22d3ee" stroke-opacity="0.55" />
+    <path d="M336 126 V84 L364 56 V32" stroke="url(#sgTraceV)" />
+
+    <!-- Trazas luminosas de circuito: abajo -->
+    <path d="M224 314 V356 L196 384 V408" stroke="url(#sgTraceV)" />
+    <path d="M252 314 V372 L236 388" stroke="#22d3ee" stroke-opacity="0.55" />
+    <path d="M280 314 V400" stroke="#38e8ff" stroke-opacity="0.88" filter="url(#sgSoftBlur)" />
+    <path d="M308 314 V372 L324 388" stroke="#22d3ee" stroke-opacity="0.55" />
+    <path d="M336 314 V356 L364 384 V408" stroke="url(#sgTraceV)" />
+  </g>
+
+  <!-- Nodos terminales luminosos -->
+  <g filter="url(#sgSoftBlur)">
+    <circle cx="58" cy="134" r="4.5" fill="#22d3ee" />
+    <circle cx="42" cy="174" r="3.5" fill="#38bdf8" />
+    <circle cx="74" cy="220" r="5.5" fill="#67e8f9" />
+    <circle cx="46" cy="268" r="3.5" fill="#38bdf8" />
+    <circle cx="66" cy="306" r="4.5" fill="#22d3ee" />
+
+    <circle cx="502" cy="134" r="4.5" fill="#22d3ee" />
+    <circle cx="518" cy="174" r="3.5" fill="#38bdf8" />
+    <circle cx="486" cy="220" r="5.5" fill="#67e8f9" />
+    <circle cx="514" cy="268" r="3.5" fill="#38bdf8" />
+    <circle cx="494" cy="306" r="4.5" fill="#22d3ee" />
+
+    <circle cx="196" cy="32" r="4" fill="#22d3ee" />
+    <circle cx="280" cy="40" r="5.5" fill="#67e8f9" />
+    <circle cx="364" cy="32" r="4" fill="#22d3ee" />
+
+    <circle cx="196" cy="408" r="4" fill="#22d3ee" />
+    <circle cx="280" cy="400" r="5.5" fill="#67e8f9" />
+    <circle cx="364" cy="408" r="4" fill="#22d3ee" />
+  </g>
+
+  <!-- Nodos periféricos con anillo -->
+  <g stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.25">
+    <circle cx="74" cy="220" r="11" />
+    <circle cx="486" cy="220" r="11" />
+    <circle cx="280" cy="40" r="11" />
+    <circle cx="280" cy="400" r="11" />
+  </g>
+
+  <!-- Pines metálicos del procesador -->
+  <g fill="#38bdf8" fill-opacity="0.72">
+    <!-- Arriba -->
+    <rect x="220" y="114" width="8" height="16" rx="2" />
+    <rect x="248" y="114" width="8" height="16" rx="2" />
+    <rect x="276" y="114" width="8" height="16" rx="2" />
+    <rect x="304" y="114" width="8" height="16" rx="2" />
+    <rect x="332" y="114" width="8" height="16" rx="2" />
+    <!-- Abajo -->
+    <rect x="220" y="310" width="8" height="16" rx="2" />
+    <rect x="248" y="310" width="8" height="16" rx="2" />
+    <rect x="276" y="310" width="8" height="16" rx="2" />
+    <rect x="304" y="310" width="8" height="16" rx="2" />
+    <rect x="332" y="310" width="8" height="16" rx="2" />
+    <!-- Izquierda -->
+    <rect x="174" y="160" width="16" height="8" rx="2" />
+    <rect x="174" y="192" width="16" height="8" rx="2" />
+    <rect x="174" y="216" width="16" height="8" rx="2" />
+    <rect x="174" y="240" width="16" height="8" rx="2" />
+    <rect x="174" y="272" width="16" height="8" rx="2" />
+    <!-- Derecha -->
+    <rect x="370" y="160" width="16" height="8" rx="2" />
+    <rect x="370" y="192" width="16" height="8" rx="2" />
+    <rect x="370" y="216" width="16" height="8" rx="2" />
+    <rect x="370" y="240" width="16" height="8" rx="2" />
+    <rect x="370" y="272" width="16" height="8" rx="2" />
+  </g>
+
+  <!-- Cuerpo principal del procesador -->
+  <rect x="186" y="126" width="188" height="188" rx="22" fill="url(#sgChipBody)" stroke="url(#sgChipBorder)" stroke-width="2.4" />
+  <rect x="200" y="140" width="160" height="160" rx="14" fill="url(#sgCorePlate)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.2" />
+
+  <!-- Esquinas técnicas del encapsulado -->
+  <g stroke="#67e8f9" stroke-width="2" stroke-linecap="round">
+    <path d="M210 158 V150 H218" />
+    <path d="M350 158 V150 H342" />
+    <path d="M210 282 V290 H218" />
+    <path d="M350 282 V290 H342" />
+  </g>
+
+  <!-- Núcleo geométrico hexagonal inspirado en circuito inteligente -->
+  <g filter="url(#sgSoftBlur)">
+    <polygon points="280,164 328,192 328,248 280,276 232,248 232,192" fill="#0b1f3f" stroke="#22d3ee" stroke-width="2.2" />
+  </g>
+  <polygon points="280,180 314,200 314,240 280,260 246,240 246,200" fill="#102a52" stroke="#67e8f9" stroke-opacity="0.65" stroke-width="1.2" />
+
+  <!-- Interconexiones internas del núcleo -->
+  <g stroke="#38e8ff" stroke-width="1.8" stroke-linecap="round">
+    <line x1="256" y1="205" x2="280" y2="220" />
+    <line x1="304" y1="205" x2="280" y2="220" />
+    <line x1="256" y1="235" x2="280" y2="220" />
+    <line x1="304" y1="235" x2="280" y2="220" />
+    <line x1="280" y1="190" x2="280" y2="250" stroke-opacity="0.7" />
+  </g>
+  <g filter="url(#sgSoftBlur)">
+    <circle cx="280" cy="220" r="8" fill="#22d3ee" />
+    <circle cx="280" cy="220" r="3.5" fill="#ecfeff" />
+    <circle cx="256" cy="205" r="3.2" fill="#67e8f9" />
+    <circle cx="304" cy="205" r="3.2" fill="#67e8f9" />
+    <circle cx="256" cy="235" r="3.2" fill="#67e8f9" />
+    <circle cx="304" cy="235" r="3.2" fill="#67e8f9" />
+    <circle cx="280" cy="190" r="3" fill="#38bdf8" />
+    <circle cx="280" cy="250" r="3" fill="#38bdf8" />
+  </g>
+
+  <!-- Tarjetas/nodos satélites discretos de arquitectura -->
+  <g>
+    <rect x="82" y="76" width="54" height="24" rx="6" fill="#0f2342" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" />
+    <circle cx="95" cy="88" r="3" fill="#22d3ee" />
+    <rect x="104" y="85.5" width="22" height="5" rx="2.5" fill="#7dd3fc" fill-opacity="0.55" />
+
+    <rect x="424" y="76" width="54" height="24" rx="6" fill="#0f2342" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" />
+    <circle cx="437" cy="88" r="3" fill="#22d3ee" />
+    <rect x="446" y="85.5" width="22" height="5" rx="2.5" fill="#7dd3fc" fill-opacity="0.55" />
+
+    <rect x="82" y="340" width="54" height="24" rx="6" fill="#0f2342" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" />
+    <circle cx="95" cy="352" r="3" fill="#22d3ee" />
+    <rect x="104" y="349.5" width="22" height="5" rx="2.5" fill="#7dd3fc" fill-opacity="0.55" />
+
+    <rect x="424" y="340" width="54" height="24" rx="6" fill="#0f2342" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" />
+    <circle cx="437" cy="352" r="3" fill="#22d3ee" />
+    <rect x="446" y="349.5" width="22" height="5" rx="2.5" fill="#7dd3fc" fill-opacity="0.55" />
+  </g>
+</svg>
